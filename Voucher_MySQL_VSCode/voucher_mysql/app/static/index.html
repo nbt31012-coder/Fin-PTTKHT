@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ưu đãi thành viên · Voucher</title><meta name="description" content="Hệ thống quản lý voucher thành viên – tích hợp ưu đãi, đổi Xu và kho voucher."><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header">
+  <div class="header-content">
+    <button class="menu" id="mobileMenu" aria-label="Mở menu" aria-expanded="false">☰</button>
+    <button class="brand" data-action="nav" data-id="wallet" aria-label="Về kho Voucher">
+      <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 13h38v8a5 5 0 0 0 0 10v8H5v-8a5 5 0 0 0 0-10z" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M27 14v24" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 4"/></svg></span>
+      <span><strong>Ưu đãi thành viên</strong><small>Voucher &amp; quyền lợi</small></span>
+    </button>
+    <form class="global-search" id="globalSearchForm" role="search">
+      <label class="sr-only" for="globalSearch">Tìm kiếm ưu đãi</label>
+      <input id="globalSearch" type="search" placeholder="Tìm tên hoặc mã voucher..." autocomplete="off">
+      <button type="submit" aria-label="Tìm kiếm ưu đãi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><span>Tìm kiếm</span></button>
+    </form>
+    <div class="header-right"><div class="wallet-top" id="walletTop"></div><button id="account" class="account" aria-label="Chuyển tài khoản mô phỏng"></button></div>
+  </div>
+</header>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-profile" id="profile"></div>
+    <nav id="nav" aria-label="Điều hướng phân hệ"></nav>
+    <div class="sidebar-bottom"><div class="divider"></div><p>Phân hệ quản lý voucher</p><span>Hệ thống mô phỏng</span></div>
+  </aside>
+  <div class="main">
+    <div class="breadcrumb" id="crumb">Quản lý voucher / Kho Voucher</div>
+    <main id="page" aria-live="polite"></main>
+    <footer>Quyền lợi thành viên · Phân hệ Voucher — HTTT QLy</footer>
+  </div>
+</div>
+<div id="modal" class="overlay" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close" aria-label="Đóng" id="closeModal">×</button><div id="modalBody"></div></div></div><div id="toast" class="toast" role="status" hidden></div>
+<script>window.VOUCHER_BACKEND=true;</script><script src="engine.js"></script><script src="app.js"></script></body></html>

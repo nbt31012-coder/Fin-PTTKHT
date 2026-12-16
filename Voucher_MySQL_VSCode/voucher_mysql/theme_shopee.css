@@ -1,0 +1,33 @@
+/* Bảng màu thống nhất dự án HTTT QLy — lấy cảm hứng từ Shopee. */
+:root{
+  --primary: #EE4D2D;
+  --primary-action: #D73B20;
+  --primary-hover: #BF321A;
+  --primary-text: #B8321C;
+  --primary-light: #FFF1ED;
+  --primary-hover-bg: #FFE5DD;
+  --primary-border: #F5B5A6;
+  --background: #F5F5F5;
+  --surface: #FFFFFF;
+  --surface-alt: #FAFAFA;
+  --text: #222222;
+  --text-secondary: #666666;
+  --text-muted: #757575;
+  --border: #E5E5E5;
+  --input-border: #D1D1D1;
+  --success: #168348;
+  --success-bg: #E8F6ED;
+  --success-border: #8FCBA4;
+  --warning: #9A6400;
+  --warning-bg: #FFF5DB;
+  --warning-border: #F1D697;
+  --error: #C52222;
+  --error-bg: #FDECEC;
+  --error-dark: #A51E1E;
+  --shipping: #08796F;
+  --shipping-bg: #E6F7F5;
+  --overlay: #22222280;
+  --shadow: #22222212;
+  --shadow-modal: #22222240;
+  --shadow-toast: #22222233;
+}
