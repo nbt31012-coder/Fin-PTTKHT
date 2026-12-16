@@ -1,0 +1,1 @@
+{"name":"uudai-hub","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node server.mjs","setup":"node scripts/setup.mjs","test":"node --test"},"dependencies":{"mysql2":"^3.14.0"},"engines":{"node":">=20"}}
